@@ -138,20 +138,17 @@ A curated list of the best open-source AI accounting assistants, AI-assisted ERP
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI in accounting software market is estimated at **$9.3 billion to $10.87 billion in 2026** (up from ~$6.7B–$7.52B in 2025), growing at a **39%–44% CAGR**. The sector exhibits **medium concentration**: the core ledger layer is concentrated at the top among established incumbents (Intuit, Xero, Sage), while the specialized AI automation layer (AP, month-end close, startup bookkeeping) remains **highly fragmented** with agile point-solution contenders.
 
-* [Sage Copilot (Sage AI Assistant)](https://sage.com) - Generative AI assistant embedded across Sage Intacct and Sage Accounting that automates invoicing, cash flow forecasting, variance analysis, and close tasks.
-
-* [Intuit Assist (QuickBooks AI)](https://intuit.com) - Generative AI financial assistant built into QuickBooks Online offering automated categorization, cash flow insights, invoice reminders, and tax prep guidance.
-
-* [Xero JAX (Just Ask Xero)](https://xero.com) - AI-powered business companion inside Xero enabling users to generate quotes, send invoices, track cash flow, and query financial data via web, WhatsApp, and email.
-
-* [Vic.ai](https://vic.ai) - Autonomous AI accounting and accounts payable platform specializing in touchless invoice processing, GL coding predictions, and PO matching.
-
-* [Numeric](https://numeric.io) - AI-powered month-end close and accounting automation platform offering automated flux analysis, account reconciliations, and technical accounting research.
-
-* [Rillet](https://rillet.com) - Modern AI-native general ledger and ERP built for high-growth SaaS businesses with automated revenue recognition, Stripe/Salesforce sync, and instant close.
-
-* [Puzzle](https://puzzle.io) - AI-powered startup accounting software delivering real-time accrual bookkeeping, automated transaction categorization, burn rate tracking, and ARR metrics.
-
-* [Truewind](https://truewind.ai) - AI-powered bookkeeping and finance platform combining generative AI automation with dedicated accounting experts for startups and SMBs.
+| Product | Description | Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Intuit Assist (QuickBooks AI)](https://intuit.com) | Generative AI financial assistant built into QuickBooks Online offering automated categorization, cash flow insights, invoice reminders, and tax prep guidance. | Included with QuickBooks Online starting at $23–$38/mo | 30-day free trial (full QuickBooks Online access) | ~$21.45B FY26 revenue (~$71B–$92B market cap) |
+| [Xero JAX (Just Ask Xero)](https://xero.com) | AI-powered business companion inside Xero enabling users to generate quotes, send invoices, track cash flow, and query financial data via web, WhatsApp, and email. | Included with Xero Starter plan starting at $29/mo | 30-day free trial (full access, no credit card required) | ~NZ$2.75B FY26 revenue (~$12B–$15B+ USD market cap) |
+| [Sage Copilot (Sage AI Assistant)](https://sage.com) | Generative AI assistant embedded across Sage Intacct and Sage Accounting that automates invoicing, cash flow forecasting, variance analysis, and close tasks. | Included with Sage Accounting Start plan at £15–£20/mo | 30-day free trial (or 3-month promotional offer) | ~£2.78B FY26 revenue (~$13.3B–$13.4B USD market cap) |
+| [Rillet](https://rillet.com) | Modern AI-native general ledger and ERP built for high-growth SaaS businesses with automated revenue recognition, Stripe/Salesforce sync, and instant close. | Sales-led enterprise quote (no public flat-rate tiers) | No free tier or self-serve trial (demo & enterprise contract required) | ~$1B valuation ($200M+ total funding) |
+| [Vic.ai](https://vic.ai) | Autonomous AI accounting and accounts payable platform specializing in touchless invoice processing, GL coding predictions, and PO matching. | Sales-led custom quote based on monthly invoice volume | No free tier or self-serve trial (custom product demo only) | ~$223M est. valuation ($115M total funding) |
+| [Numeric](https://numeric.io) | AI-powered month-end close and accounting automation platform offering automated flux analysis, account reconciliations, and technical accounting research. | Starts at ~$30/user/mo (Essentials); custom quote for Growth/Enterprise | No free tier or self-serve trial (sales-led demo only) | ~$7.8M est. ARR ($89M total funding) |
+| [Truewind](https://truewind.ai) | AI-powered bookkeeping and finance platform combining generative AI automation with dedicated accounting experts for startups and SMBs. | Sales-led custom quote based on close complexity & volume | No free tier or self-serve trial (custom pilot via order form) | ~$52M est. valuation ($16M–$17M total funding) |
+| [Puzzle](https://puzzle.io) | AI-powered startup accounting software delivering real-time accrual bookkeeping, automated transaction categorization, burn rate tracking, and ARR metrics. | Starts at $30/mo (Starter: 1 seat, 25 lifetime AI credits) | Free forever for formation-stage startups under $20,000/mo in transactions | $50M total funding (7,000+ customers) |
